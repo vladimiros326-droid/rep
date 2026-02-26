@@ -124,7 +124,10 @@ function renderProducts(products) {
                 <div class="chat-product-info">
                     <h4>${product.emoji} ${product.name}</h4>
                     <p>${product.price}</p>
-                    <a href="${product.url}" class="view-btn">Посмотреть</a>
+                    <div class="chat-product-actions">
+                        <a href="${product.url}" class="view-btn">Посмотреть</a>
+                        <button class="add-to-cart-btn-chat" data-name="${product.name}">В корзину</button>
+                    </div>
                 </div>
             </div>
         `;
@@ -133,6 +136,16 @@ function renderProducts(products) {
 
     productsDiv.innerHTML = html;
     chatMessages.appendChild(productsDiv);
+
+    // Add event listeners to new buttons
+    productsDiv.querySelectorAll('.add-to-cart-btn-chat').forEach(btn => {
+        btn.addEventListener('click', () => {
+            cartItems++;
+            updateCartIndicator();
+            alert(`Товар "${btn.getAttribute('data-name')}" добавлен в корзину!`);
+        });
+    });
+
     chatMessages.scrollTop = chatMessages.scrollHeight;
 }
 
@@ -231,9 +244,9 @@ style.textContent = `
 }
 
 .chat-products-grid {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     gap: 12px;
-    overflow-x: auto;
     padding-bottom: 8px;
     width: 100%;
 }
@@ -269,14 +282,31 @@ style.textContent = `
     padding: 0 !important;
 }
 
-.view-btn {
+.chat-product-actions {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.view-btn, .add-to-cart-btn-chat {
     display: inline-block;
-    padding: 4px 8px;
+    padding: 6px 8px;
     background: #4DB027;
     color: white;
     text-decoration: none;
     font-size: 12px;
+    border: none;
     border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.add-to-cart-btn-chat {
+    background: #333;
+}
+
+.add-to-cart-btn-chat:hover {
+    background: #555;
 }
 `;
 document.head.appendChild(style);
