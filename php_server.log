@@ -1,166 +1,76 @@
-[Thu Feb 26 07:14:11 2026] PHP 8.3.6 Development Server (http://localhost:8000) started
-[Thu Feb 26 07:14:13 2026] [::1]:36112 Accepted
-[Thu Feb 26 07:14:13 2026] [::1]:36112 [200]: HEAD /index.html
-[Thu Feb 26 07:14:13 2026] [::1]:36112 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60548 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60548 [200]: GET /index.html
-[Thu Feb 26 07:15:13 2026] [::1]:60548 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60556 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60558 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60556 [200]: GET /css/styles.css
-[Thu Feb 26 07:15:13 2026] [::1]:60558 [404]: GET /images/logo-leaf.svg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60558 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60556 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60560 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60560 [404]: GET /images/banner-bg.webp - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60560 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60566 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60582 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60566 [404]: GET /images/assistant-main.webp - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60566 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60582 [404]: GET /images/tea-1.jpg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60582 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60598 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60614 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60618 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60628 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60642 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60648 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60598 [404]: GET /images/heart.svg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60598 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60614 [200]: GET /js/main.js
-[Thu Feb 26 07:15:13 2026] [::1]:60618 [404]: GET /images/star.svg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60618 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60614 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60628 [404]: GET /images/tea-2.jpg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60628 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60642 [404]: GET /images/tea-3.jpg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60642 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60648 [200]: GET /images/tea-4.jpg
-[Thu Feb 26 07:15:13 2026] [::1]:60648 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60652 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60654 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60666 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60652 [200]: GET /images/tea-5.jpg
-[Thu Feb 26 07:15:13 2026] [::1]:60652 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60654 [404]: GET /images/assistant-icon.webp - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60654 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60666 [404]: GET /images/assistant-full.png - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60666 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60676 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60692 Accepted
-[Thu Feb 26 07:15:13 2026] [::1]:60676 [404]: GET /images/heart.svg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60676 Closing
-[Thu Feb 26 07:15:13 2026] [::1]:60692 [404]: GET /images/star.svg - No such file or directory
-[Thu Feb 26 07:15:13 2026] [::1]:60692 Closing
-[Thu Feb 26 07:15:14 2026] [::1]:60706 Accepted
-[Thu Feb 26 07:15:14 2026] [::1]:60706 [200]: GET /api.php?get_prompts=1
-[Thu Feb 26 07:15:14 2026] [::1]:60706 Closing
-[Thu Feb 26 07:15:16 2026] [::1]:60722 Accepted
-[Thu Feb 26 07:15:16 2026] [::1]:60722 [200]: GET /api.php?query=%D0%B3%D0%B0%D0%B1%D0%B0
-[Thu Feb 26 07:15:16 2026] [::1]:60722 Closing
-[Thu Feb 26 07:15:20 2026] [::1]:60724 Accepted
-[Thu Feb 26 07:15:20 2026] [::1]:60724 [200]: GET /api.php?query=%D0%B2%D0%B5%D1%87%D0%B5%D1%80
-[Thu Feb 26 07:15:20 2026] [::1]:60724 Closing
-[Thu Feb 26 07:15:20 2026] [::1]:60730 Accepted
-[Thu Feb 26 07:15:20 2026] [::1]:60740 Accepted
-[Thu Feb 26 07:15:20 2026] [::1]:60742 Accepted
-[Thu Feb 26 07:15:20 2026] [::1]:60730 [200]: GET /images/teguanin.jpg
-[Thu Feb 26 07:15:20 2026] [::1]:60740 [200]: GET /images/gaba.jpg
-[Thu Feb 26 07:15:20 2026] [::1]:60742 [200]: GET /images/jasmine.jpg
-[Thu Feb 26 07:15:20 2026] [::1]:60730 Closing
-[Thu Feb 26 07:15:20 2026] [::1]:60740 Closing
-[Thu Feb 26 07:15:20 2026] [::1]:60742 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59044 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59044 [200]: GET /index.html
-[Thu Feb 26 07:20:46 2026] [::1]:59044 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59050 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59064 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59076 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59082 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59098 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59106 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59050 [200]: GET /css/styles.css
-[Thu Feb 26 07:20:46 2026] [::1]:59050 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59118 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59064 [404]: GET /images/I52-983;24-2894.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59064 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59076 [200]: GET /images/54-1420.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59082 [200]: GET /images/54-1314.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59076 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59082 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59098 [200]: GET /images/I62-808;59-879.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59098 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59106 [404]: GET /images/I62-808;62-804;105-10923;62-783.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59106 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59122 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59118 [200]: GET /js/main.js
-[Thu Feb 26 07:20:46 2026] [::1]:59118 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59128 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59144 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59150 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59154 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59122 [404]: GET /images/I62-808;67-1418;64-1390.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59122 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59128 [200]: GET /images/I67-1745;59-879.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59144 [404]: GET /images/I67-1745;62-804;105-10923;62-783.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59156 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59144 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59128 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59162 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59150 [404]: GET /images/I67-1745;67-1418;64-1390.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59154 [200]: GET /images/I67-1781;59-879.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59150 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59154 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59156 [404]: GET /images/I67-1781;62-804;105-10923;62-783.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59156 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59176 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59162 [404]: GET /images/I67-1781;67-1418;64-1390.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59162 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59180 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59194 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59202 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59176 [200]: GET /images/I67-1817;59-879.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59212 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59222 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59176 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59180 [404]: GET /images/I67-1817;62-804;105-10923;62-783.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59180 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59194 [404]: GET /images/I67-1817;67-1418;64-1390.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59194 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59202 [200]: GET /images/I67-1853;59-879.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59202 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59212 [404]: GET /images/I67-1853;62-804;105-10923;62-783.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59212 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59222 [404]: GET /images/I67-1853;67-1418;64-1390.svg - No such file or directory
-[Thu Feb 26 07:20:46 2026] [::1]:59222 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59228 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59230 Accepted
-[Thu Feb 26 07:20:46 2026] [::1]:59228 [200]: GET /images/I67-2847;67-2843.webp
-[Thu Feb 26 07:20:46 2026] [::1]:59230 [200]: GET /images/assistant_full.png
-[Thu Feb 26 07:20:46 2026] [::1]:59228 Closing
-[Thu Feb 26 07:20:46 2026] [::1]:59230 Closing
-[Thu Feb 26 07:20:47 2026] [::1]:59246 Accepted
-[Thu Feb 26 07:20:47 2026] [::1]:59246 [200]: GET /api.php?get_prompts=1
-[Thu Feb 26 07:20:47 2026] [::1]:59246 Closing
-[Thu Feb 26 07:20:49 2026] [::1]:59254 Accepted
-[Thu Feb 26 07:20:49 2026] [::1]:59254 [200]: GET /api.php?query=%D0%B3%D0%B0%D0%B1%D0%B0
-[Thu Feb 26 07:20:49 2026] [::1]:59254 Closing
-[Thu Feb 26 07:20:52 2026] [::1]:59260 Accepted
-[Thu Feb 26 07:20:52 2026] [::1]:59260 [200]: GET /api.php?query=%D0%B2%D0%B5%D1%87%D0%B5%D1%80
-[Thu Feb 26 07:20:52 2026] [::1]:59260 Closing
-[Thu Feb 26 07:20:52 2026] [::1]:59272 Accepted
-[Thu Feb 26 07:20:52 2026] [::1]:59284 Accepted
-[Thu Feb 26 07:20:52 2026] [::1]:59286 Accepted
-[Thu Feb 26 07:20:52 2026] [::1]:59272 [200]: GET /images/teguanin.jpg
-[Thu Feb 26 07:20:52 2026] [::1]:59284 [200]: GET /images/gaba.jpg
-[Thu Feb 26 07:20:52 2026] [::1]:59286 [200]: GET /images/jasmine.jpg
-[Thu Feb 26 07:20:52 2026] [::1]:59272 Closing
-[Thu Feb 26 07:20:52 2026] [::1]:59284 Closing
-[Thu Feb 26 07:20:52 2026] [::1]:59286 Closing
-[Thu Feb 26 07:23:51 2026] [::1]:47220 Accepted
-[Thu Feb 26 07:23:51 2026] [::1]:47220 [200]: GET /api.php?get_prompts=1
-[Thu Feb 26 07:23:51 2026] [::1]:47220 Closing
-[Thu Feb 26 07:24:11 2026] [::1]:51662 Accepted
-[Thu Feb 26 07:24:11 2026] [::1]:51662 [200]: GET /api.php?query=%D0%B2%D0%B5%D1%87%D0%B5%D1%80
-[Thu Feb 26 07:24:11 2026] [::1]:51662 Closing
+[Thu Feb 26 08:23:47 2026] PHP 8.3.6 Development Server (http://localhost:8000) started
+[Thu Feb 26 08:24:12 2026] [::1]:52168 Accepted
+[Thu Feb 26 08:24:12 2026] [::1]:52168 [200]: GET /index.html
+[Thu Feb 26 08:24:12 2026] [::1]:52168 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52182 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52188 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52204 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52182 [200]: GET /css/styles.css
+[Thu Feb 26 08:24:13 2026] [::1]:52182 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52210 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52220 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52222 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52230 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52188 [404]: GET /images/I52-983;24-2894.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52204 [200]: GET /images/54-1420.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52210 [200]: GET /images/54-1314.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52188 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52204 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52210 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52220 [200]: GET /images/I62-808;59-879.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52220 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52222 [404]: GET /images/I62-808;62-804;105-10923;62-783.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52222 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52230 [200]: GET /js/main.js
+[Thu Feb 26 08:24:13 2026] [::1]:52230 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52242 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52248 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52262 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52274 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52284 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52242 [404]: GET /images/I62-808;67-1418;64-1390.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52242 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52248 [200]: GET /images/I67-1745;59-879.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52248 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52286 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52262 [404]: GET /images/I67-1745;62-804;105-10923;62-783.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52262 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52274 [404]: GET /images/I67-1745;67-1418;64-1390.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52274 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52284 [200]: GET /images/I67-1781;59-879.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52284 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52290 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52286 [404]: GET /images/I67-1781;62-804;105-10923;62-783.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52286 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52302 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52318 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52320 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52322 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52290 [404]: GET /images/I67-1781;67-1418;64-1390.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52290 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52324 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52302 [200]: GET /images/I67-1817;59-879.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52318 [404]: GET /images/I67-1817;62-804;105-10923;62-783.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52318 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52320 [404]: GET /images/I67-1817;67-1418;64-1390.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52302 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52320 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52322 [200]: GET /images/I67-1853;59-879.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52322 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52334 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52324 [404]: GET /images/I67-1853;62-804;105-10923;62-783.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52324 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52342 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52352 Accepted
+[Thu Feb 26 08:24:13 2026] [::1]:52334 [404]: GET /images/I67-1853;67-1418;64-1390.svg - No such file or directory
+[Thu Feb 26 08:24:13 2026] [::1]:52334 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52342 [200]: GET /images/I67-2847;67-2843.webp
+[Thu Feb 26 08:24:13 2026] [::1]:52352 [200]: GET /images/assistant_full.png
+[Thu Feb 26 08:24:13 2026] [::1]:52342 Closing
+[Thu Feb 26 08:24:13 2026] [::1]:52352 Closing
+[Thu Feb 26 08:24:14 2026] [::1]:52356 Accepted
+[Thu Feb 26 08:24:14 2026] [::1]:52360 Accepted
+[Thu Feb 26 08:24:14 2026] [::1]:52356 [200]: GET /images/teguanin.jpg
+[Thu Feb 26 08:24:14 2026] [::1]:52360 [200]: GET /images/gaba.jpg
+[Thu Feb 26 08:24:14 2026] [::1]:52356 Closing
+[Thu Feb 26 08:24:14 2026] [::1]:52360 Closing
