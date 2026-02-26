@@ -84,9 +84,16 @@ function sendMessage() {
             removeLoader();
             if (data.type === 'text') {
                 addMessage(data.content, 'bot');
-            } else if (data.type === 'products') {
-                addMessage(data.message, 'bot');
-                renderProducts(data.products);
+            } else if (data.type === 'results') {
+                if (data.content) {
+                    addMessage(data.content, 'bot');
+                }
+                if (data.products && data.products.length > 0) {
+                    if (data.message) {
+                        addMessage(data.message, 'bot');
+                    }
+                    renderProducts(data.products);
+                }
             }
         })
         .catch(error => {
@@ -114,7 +121,7 @@ function renderProducts(products) {
     if (!products || products.length === 0) return;
 
     const productsDiv = document.createElement('div');
-    productsDiv.className = 'message bot-message products-carousel';
+    productsDiv.className = 'message bot-message';
 
     let html = '<div class="chat-products-grid">';
     products.forEach(product => {
@@ -123,8 +130,11 @@ function renderProducts(products) {
                 <img src="${product.image}" alt="${product.name}">
                 <div class="chat-product-info">
                     <h4>${product.emoji} ${product.name}</h4>
-                    <p>${product.price}</p>
-                    <a href="${product.url}" class="view-btn">Посмотреть</a>
+                    <p class="chat-product-price">${product.price}</p>
+                    <div class="chat-product-actions">
+                        <a href="${product.url}" class="view-btn">Инфо</a>
+                        <button class="chat-add-btn" onclick="addToCart(event)">В корзину</button>
+                    </div>
                 </div>
             </div>
         `;
@@ -134,6 +144,13 @@ function renderProducts(products) {
     productsDiv.innerHTML = html;
     chatMessages.appendChild(productsDiv);
     chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+
+function addToCart(event) {
+    event.stopPropagation();
+    cartItems++;
+    updateCartIndicator();
+    alert('Товар добавлен в корзину!');
 }
 
 // Show Loader
@@ -231,52 +248,86 @@ style.textContent = `
 }
 
 .chat-products-grid {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 12px;
-    overflow-x: auto;
     padding-bottom: 8px;
     width: 100%;
 }
 
 .chat-product-card {
-    min-width: 150px;
     background: #f9f9f9;
     border-radius: 8px;
     overflow: hidden;
     border: 1px solid #eee;
+    display: flex;
+    flex-direction: column;
 }
 
 .chat-product-card img {
     width: 100%;
-    height: 100px;
+    height: 120px;
     object-fit: cover;
 }
 
 .chat-product-info {
-    padding: 8px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
 }
 
 .chat-product-info h4 {
     font-size: 14px;
-    margin: 0 0 4px 0;
+    margin: 0 0 8px 0;
+    line-height: 1.2;
 }
 
-.chat-product-info p {
+.chat-product-price {
     font-weight: bold;
     color: #4DB027;
-    margin: 0 0 8px 0 !important;
+    font-size: 16px;
+    margin-bottom: 12px;
     background: none !important;
     padding: 0 !important;
 }
 
+.chat-product-actions {
+    display: flex;
+    gap: 6px;
+    margin-top: auto;
+}
+
+.view-btn, .chat-add-btn {
+    padding: 8px 4px;
+    border-radius: 6px;
+    font-size: 12px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    flex: 1;
+    border: none;
+    transition: background 0.2s;
+}
+
 .view-btn {
-    display: inline-block;
-    padding: 4px 8px;
+    background: #E8F5E9;
+    color: #4DB027;
+}
+
+.chat-add-btn {
     background: #4DB027;
     color: white;
-    text-decoration: none;
-    font-size: 12px;
-    border-radius: 4px;
+}
+
+.chat-add-btn:hover {
+    background: #3e8f1f;
+}
+
+@media (max-width: 480px) {
+    .chat-products-grid {
+        grid-template-columns: 1fr;
+    }
 }
 `;
 document.head.appendChild(style);

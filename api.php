@@ -21,25 +21,18 @@ if (isset($_GET['query'])) {
     $stmt->execute([$query, "%$query%", "%$query%"]);
     $products = $stmt->fetchAll();
 
-    if ($article) {
+    if ($article || !empty($products)) {
         $response = [
-            'type' => 'text',
-            'content' => $article['content']
-        ];
-
-        // If there are also products, we might want to mention them or handle in next turn
-        // For simplicity, if we have an article, we send it.
-    } elseif (!empty($products)) {
-        $response = [
-            'type' => 'products',
-            'message' => 'Вот что я нашел по вашему запросу:',
-            'products' => $products
+            'type' => 'results',
+            'content' => $article ? $article['content'] : null,
+            'products' => !empty($products) ? $products : null,
+            'message' => !empty($products) ? 'Вот что я нашел по вашему запросу:' : null
         ];
     } else {
         // Generic fallback
         $response = [
             'type' => 'text',
-            'content' => 'К сожалению, я не смог найти точного ответа на ваш вопрос. Попробуйте спросить о габе, улунах или чае для вечера.'
+            'content' => 'Извините, подходящего чая мы не нашли.'
         ];
     }
 
